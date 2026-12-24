@@ -1,5 +1,5 @@
 # STM32
- Milestone 1: Bare-Metal Blinky
+**Milestone 1: Bare-Metal Blinky**
 
 **Course:** SKEE3223 Microprocessors, UTM
 **Name / Matric No.:** (MUHAMMAD AFIQ DANISH BIN MOHD SHARIZAN) / (A25KE0282)
